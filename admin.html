@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель — Ритмы Мечты</title>
+  <meta name="description" content="Панель администратора студии танцев «Ритмы Мечты».">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Ритмы Мечты — на главную">
+        <img class="logo__img" src="logo.jpg" alt="Логотип студии танцев «Ритмы Мечты»" width="48" height="48">
+        <span>Ритмы Мечты</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Открыть меню">
+        <span class="nav__burger-icon"></span>
+      </label>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="catalog.html">Направления</a></li>
+          <li><a class="nav__link" href="direction.html">О направлении</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="nav__link" href="faq.html">Вопросы и ответы</a></li>
+          <li><a class="nav__link" href="login.html">Вход</a></li>
+          <li><a class="nav__link" href="register.html">Регистрация</a></li>
+          <li><a class="nav__link nav__link--profile" href="profile.html">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Панель администратора</h1>
+        <p class="section__lead">Управление заявками и расписанием студии.</p>
+
+        <div class="dashboard">
+          <nav class="dashboard__nav" aria-label="Меню админки">
+            <ul>
+              <li><a href="admin.html">Заявки</a></li>
+              <li><a href="#">Расписание</a></li>
+              <li><a href="#">Педагоги</a></li>
+              <li><a href="#">Направления</a></li>
+            </ul>
+          </nav>
+
+          <div class="dashboard__content">
+            <h2>Новые заявки на пробное занятие</h2>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Имя</th>
+                    <th scope="col">Телефон</th>
+                    <th scope="col">Направление</th>
+                    <th scope="col">Дата заявки</th>
+                    <th scope="col">Статус</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Ольга Петрова</td><td>+7 (999) 111-22-33</td><td>Стретчинг</td><td>10.09.2026</td><td>Новая</td></tr>
+                  <tr><td>Игорь Смирнов</td><td>+7 (999) 444-55-66</td><td>Бальные танцы</td><td>10.09.2026</td><td>Новая</td></tr>
+                  <tr><td>Мария Ким</td><td>+7 (999) 777-88-99</td><td>Детская хореография</td><td>09.09.2026</td><td>Обработана</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h3 class="footer__title">Ритмы Мечты</h3>
+          <p>Студия танцев для детей и взрослых.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Направления</a></li>
+            <li><a href="faq.html">Вопросы и ответы</a></li>
+            <li><a href="register.html">Регистрация</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li>г. Липецк, ул. Космонавтов, 7</li>
+            <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><a href="mailto:info@rhythms.ru">info@rhythms.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 «Ритмы Мечты». Все права защищены. Год разработки: 2026.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

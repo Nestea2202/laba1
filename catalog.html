@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Направления — Ритмы Мечты</title>
+  <meta name="description" content="Каталог танцевальных направлений студии «Ритмы Мечты»: современная и детская хореография, бальные танцы, стретчинг и другое.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Ритмы Мечты — на главную">
+        <img class="logo__img" src="logo.jpg" alt="Логотип студии танцев «Ритмы Мечты»" width="48" height="48">
+        <span>Ритмы Мечты</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Открыть меню">
+        <span class="nav__burger-icon"></span>
+      </label>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link nav__link--active" href="catalog.html" aria-current="page">Направления</a></li>
+          <li><a class="nav__link" href="direction.html">О направлении</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="nav__link" href="faq.html">Вопросы и ответы</a></li>
+          <li><a class="nav__link" href="login.html">Вход</a></li>
+          <li><a class="nav__link" href="register.html">Регистрация</a></li>
+          <li><a class="nav__link nav__link--profile" href="profile.html">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / Направления
+      </nav>
+
+      <section class="section">
+        <h1 class="section__title" id="catalog-title">Направления студии</h1>
+        <p class="section__lead">Каждое направление ведёт опытный педагог. Занятия проходят в группах до 12 человек.</p>
+
+        <!-- Макет "Сайдбар + Контент" на Grid -->
+        <div class="catalog-layout">
+          <aside class="catalog-sidebar">
+            <h2 class="catalog-sidebar__title">Фильтры</h2>
+            <ul class="catalog-sidebar__list">
+              <li><a href="#">Все направления</a></li>
+              <li><a href="#">Для детей</a></li>
+              <li><a href="#">Для взрослых</a></li>
+              <li><a href="#">Пробное занятие</a></li>
+            </ul>
+          </aside>
+
+          <div class="cards">
+            <article class="card">
+              <img class="card__img" src="sovhor.jpg" alt="Современная хореография" width="400" height="180">
+              <div class="card__body">
+                <h2>Современная хореография</h2>
+                <p class="card__text">Импровизация, контемпорари, работа с телом и дыханием.</p>
+                <a class="btn btn--outline" href="direction.html#contemporary">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card__img" src="dethor.jpg" alt="Детская хореография" width="400" height="180">
+              <div class="card__body">
+                <h2>Детская хореография</h2>
+                <p class="card__text">Ритм, координация и первая сцена для детей от 4 лет.</p>
+                <a class="btn btn--outline" href="direction.html#kids">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card__img" src="baltan.jpg" alt="Бальные танцы" width="400" height="180">
+              <div class="card__body">
+                <h2>Бальные танцы</h2>
+                <p class="card__text">Европейская и латиноамериканская программа для пар.</p>
+                <a class="btn btn--outline" href="direction.html#ballroom">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card__img" src="stretch.jpg" alt="Стретчинг" width="400" height="180">
+              <div class="card__body">
+                <h2>Стретчинг</h2>
+                <p class="card__text">Гибкость, плавность и бережная работа с мышцами.</p>
+                <a class="btn btn--outline" href="direction.html#stretching">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card__img" src="hiphop.jpg" alt="Хип-хоп" width="400" height="180">
+              <div class="card__body">
+                <h2>Хип-хоп</h2>
+                <p class="card__text">Энергия, грув и современный ритм. Базовые элементы и связки.</p>
+                <a class="btn btn--outline" href="direction.html#hiphop">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card__img" src="vog.jpg" alt="Vogue (вог)" width="400" height="180">
+              <div class="card__body">
+                <h2>Vogue (вог)</h2>
+                <p class="card__text">Бальная культура, линии тела и уверенная подача.</p>
+                <a class="btn btn--outline" href="direction.html#vogue">Подробнее</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h3 class="footer__title">Ритмы Мечты</h3>
+          <p>Студия танцев для детей и взрослых.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Направления</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+            <li><a href="faq.html">Вопросы и ответы</a></li>
+            <li><a href="register.html">Регистрация</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li>г. Липецк, ул. Космонавтов, 7</li>
+            <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><a href="mailto:info@rhythms.ru">info@rhythms.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 «Ритмы Мечты». Все права защищены. Год разработки: 2026.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

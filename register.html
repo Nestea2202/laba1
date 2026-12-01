@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Ритмы Мечты</title>
+  <meta name="description" content="Регистрация в личном кабинете студии танцев «Ритмы Мечты».">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Ритмы Мечты — на главную">
+        <img class="logo__img" src="logo.jpg" alt="Логотип студии танцев «Ритмы Мечты»" width="48" height="48">
+        <span>Ритмы Мечты</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Открыть меню">
+        <span class="nav__burger-icon"></span>
+      </label>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="catalog.html">Направления</a></li>
+          <li><a class="nav__link" href="direction.html">О направлении</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="nav__link" href="faq.html">Вопросы и ответы</a></li>
+          <li><a class="nav__link" href="login.html">Вход</a></li>
+          <li><a class="nav__link nav__link--active" href="register.html" aria-current="page">Регистрация</a></li>
+          <li><a class="nav__link nav__link--profile" href="profile.html">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Регистрация</h1>
+        <p class="section__lead">Создайте личный кабинет, чтобы записываться на занятия и следить за расписанием.</p>
+
+        <form class="form" action="#" method="post" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="reg-name">Имя и фамилия</label>
+            <input class="form__input" type="text" id="reg-name" name="name"
+                   placeholder="Анна Соколова" required minlength="2" autocomplete="name">
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="reg-email">Электронная почта</label>
+            <input class="form__input" type="email" id="reg-email" name="email"
+                   placeholder="you@example.com" required autocomplete="email">
+            <p class="form__hint">Мы не передаём почту третьим лицам.</p>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="reg-phone">Телефон</label>
+            <input class="form__input" type="tel" id="reg-phone" name="phone"
+                   placeholder="+7 (___) ___-__-__" required
+                   pattern="\+7\s?\(?\d{3}\)?\s?\d{3}-?\d{2}-?\d{2}" autocomplete="tel">
+            <p class="form__hint">Формат: +7 (999) 123-45-67</p>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="reg-password">Пароль</label>
+            <input class="form__input" type="password" id="reg-password" name="password"
+                   placeholder="Минимум 8 символов" required minlength="8" autocomplete="new-password">
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="reg-direction">Направление</label>
+            <select class="form__select" id="reg-direction" name="direction" required>
+              <option value="">— Выберите —</option>
+              <option value="contemporary">Современная хореография</option>
+              <option value="kids">Детская хореография</option>
+              <option value="ballroom">Бальные танцы</option>
+              <option value="stretching">Стретчинг</option>
+              <option value="hiphop">Хип-хоп</option>
+              <option value="vogue">Вог</option>
+            </select>
+          </div>
+
+          <div class="form__group form__checkbox">
+            <input type="checkbox" id="reg-agree" name="agree" required>
+            <label for="reg-agree">Я согласен(на) с правилами студии и обработкой персональных данных</label>
+          </div>
+
+          <button class="btn btn--primary form__submit" type="submit">Зарегистрироваться</button>
+          <p class="form__footer">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h3 class="footer__title">Ритмы Мечты</h3>
+          <p>Студия танцев для детей и взрослых.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Направления</a></li>
+            <li><a href="faq.html">Вопросы и ответы</a></li>
+            <li><a href="register.html">Регистрация</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li>г. Липецк, ул. Космонавтов, 7</li>
+            <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><a href="mailto:info@rhythms.ru">info@rhythms.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 «Ритмы Мечты». Все права защищены. Год разработки: 2026.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

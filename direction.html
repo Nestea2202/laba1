@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Направления студии — Ритмы Мечты</title>
+  <meta name="description" content="Все направления студии танцев «Ритмы Мечты»: современная и детская хореография, бальные танцы, стретчинг, хип-хоп, вог.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Ритмы Мечты — на главную">
+        <img class="logo__img" src="logo.jpg" alt="Логотип студии танцев «Ритмы Мечты»" width="48" height="48">
+        <span>Ритмы Мечты</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Открыть меню">
+        <span class="nav__burger-icon"></span>
+      </label>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="catalog.html">Направления</a></li>
+          <li><a class="nav__link nav__link--active" href="direction.html" aria-current="page">О направлении</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="nav__link" href="faq.html">Вопросы и ответы</a></li>
+          <li><a class="nav__link" href="login.html">Вход</a></li>
+          <li><a class="nav__link" href="register.html">Регистрация</a></li>
+          <li><a class="nav__link nav__link--profile" href="profile.html">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / Направления студии
+      </nav>
+
+      <section class="section">
+        <h1 class="section__title" id="directions-title">Направления студии «Ритмы Мечты»</h1>
+        <p class="section__lead">
+          Шесть направлений для детей и взрослых. У каждого — свой педагог,
+          расписание и атмосфера. Выберите то, что откликается именно вам.
+        </p>
+
+        <nav class="direction-toc" aria-label="Список направлений">
+          <ul class="direction-toc__list">
+            <li><a class="direction-toc__link" href="#contemporary">Современная хореография</a></li>
+            <li><a class="direction-toc__link" href="#kids">Детская хореография</a></li>
+            <li><a class="direction-toc__link" href="#ballroom">Бальные танцы</a></li>
+            <li><a class="direction-toc__link" href="#stretching">Стретчинг</a></li>
+            <li><a class="direction-toc__link" href="#hiphop">Хип-хоп</a></li>
+            <li><a class="direction-toc__link" href="#vogue">Вог</a></li>
+          </ul>
+        </nav>
+
+        <article class="direction" id="contemporary" aria-labelledby="contemporary-title">
+          <div class="direction__media">
+            <img class="direction__img" src="sovhor.jpg" alt="Занятие по современной хореографии" width="560" height="360">
+          </div>
+          <div class="direction__body">
+            <h2 class="direction__title" id="contemporary-title">Современная хореография</h2>
+            <p class="direction__text">
+              Свобода самовыражения через движение. Сочетаем элементы контемпорари,
+              импровизации и партнёрской работы. Вы научитесь слышать музыку,
+              управлять телом и находить собственный язык танца.
+            </p>
+            <dl class="direction__meta">
+              <div class="direction__meta-item"><dt>Уровень</dt><dd>любой, включая нулевой</dd></div>
+              <div class="direction__meta-item"><dt>Возраст</dt><dd>14+</dd></div>
+              <div class="direction__meta-item"><dt>Длительность</dt><dd>90 минут</dd></div>
+              <div class="direction__meta-item"><dt>Педагог</dt><dd>Анна Соколова</dd></div>
+              <div class="direction__meta-item"><dt>Расписание</dt><dd>вт, чт 19:00–20:30; сб 12:00–13:30</dd></div>
+              <div class="direction__meta-item"><dt>Стоимость</dt><dd>4 500 ₽ / 8 занятий</dd></div>
+            </dl>
+            <a class="btn btn--primary" href="register.html">Записаться</a>
+          </div>
+        </article>
+
+        <article class="direction direction--reverse" id="kids" aria-labelledby="kids-title">
+          <div class="direction__media">
+            <img class="direction__img" src="dethor.jpg" alt="Дети на занятии по детской хореографии" width="560" height="360">
+          </div>
+          <div class="direction__body">
+            <h2 class="direction__title" id="kids-title">Детская хореография</h2>
+            <p class="direction__text">
+              Развиваем координацию, чувство ритма и уверенность с ранних лет.
+              Занятия проходят в игровой форме: дети учатся двигаться, слушать
+              музыку и работать в команде, а в конце года выступают на отчётном концерте.
+            </p>
+            <dl class="direction__meta">
+              <div class="direction__meta-item"><dt>Уровень</dt><dd>для начинающих</dd></div>
+              <div class="direction__meta-item"><dt>Возраст</dt><dd>4–12 лет</dd></div>
+              <div class="direction__meta-item"><dt>Длительность</dt><dd>60 минут</dd></div>
+              <div class="direction__meta-item"><dt>Педагог</dt><dd>Мария Иванова</dd></div>
+              <div class="direction__meta-item"><dt>Расписание</dt><dd>пн, ср 17:00–18:00; сб 10:00–11:00</dd></div>
+              <div class="direction__meta-item"><dt>Стоимость</dt><dd>3 800 ₽ / 8 занятий</dd></div>
+            </dl>
+            <a class="btn btn--primary" href="register.html">Записаться</a>
+          </div>
+        </article>
+
+        <article class="direction" id="ballroom" aria-labelledby="ballroom-title">
+          <div class="direction__media">
+            <img class="direction__img" src="baltan.jpg" alt="Пара на занятии бальными танцами" width="560" height="360">
+          </div>
+          <div class="direction__body">
+            <h2 class="direction__title" id="ballroom-title">Бальные танцы</h2>
+            <p class="direction__text">
+              Классическая база, партнёрство и красивая осанка. Изучаем
+              европейскую и латиноамериканскую программы. Подходит как парам,
+              так и тем, кто приходит один — партнёра подберём на месте.
+            </p>
+            <dl class="direction__meta">
+              <div class="direction__meta-item"><dt>Уровень</dt><dd>начинающие и продолжающие</dd></div>
+              <div class="direction__meta-item"><dt>Возраст</dt><dd>16+</dd></div>
+              <div class="direction__meta-item"><dt>Длительность</dt><dd>90 минут</dd></div>
+              <div class="direction__meta-item"><dt>Педагог</dt><dd>Сергей Орлов</dd></div>
+              <div class="direction__meta-item"><dt>Расписание</dt><dd>вт, чт 20:00–21:30</dd></div>
+              <div class="direction__meta-item"><dt>Стоимость</dt><dd>5 000 ₽ / 8 занятий</dd></div>
+            </dl>
+            <a class="btn btn--primary" href="register.html">Записаться</a>
+          </div>
+        </article>
+
+        <article class="direction direction--reverse" id="stretching" aria-labelledby="stretching-title">
+          <div class="direction__media">
+            <img class="direction__img" src="stretch.jpg" alt="Занятие по стретчингу" width="560" height="360">
+          </div>
+          <div class="direction__body">
+            <h2 class="direction__title" id="stretching-title">Стретчинг</h2>
+            <p class="direction__text">
+              Гибкость, плавность и бережная работа с мышцами. Мягкие
+              растяжки, дыхательные практики и упражнения на осанку.
+              Отличное дополнение к любому танцевальному направлению
+              и способ снять напряжение после рабочего дня.
+            </p>
+            <dl class="direction__meta">
+              <div class="direction__meta-item"><dt>Уровень</dt><dd>любой</dd></div>
+              <div class="direction__meta-item"><dt>Возраст</dt><dd>16+</dd></div>
+              <div class="direction__meta-item"><dt>Длительность</dt><dd>60 минут</dd></div>
+              <div class="direction__meta-item"><dt>Педагог</dt><dd>Елена Кузнецова</dd></div>
+              <div class="direction__meta-item"><dt>Расписание</dt><dd>ср, пт 18:00–19:00</dd></div>
+              <div class="direction__meta-item"><dt>Стоимость</dt><dd>3 500 ₽ / 8 занятий</dd></div>
+            </dl>
+            <a class="btn btn--primary" href="register.html">Записаться</a>
+          </div>
+        </article>
+
+        <article class="direction" id="hiphop" aria-labelledby="hiphop-title">
+          <div class="direction__media">
+            <img class="direction__img" src="hiphop.jpg" alt="Группа на занятии хип-хопом" width="560" height="360">
+          </div>
+          <div class="direction__body">
+            <h2 class="direction__title" id="hiphop-title">Хип-хоп</h2>
+            <p class="direction__text">
+              Энергия, грув и современный ритм. Учим базовые элементы,
+              связки и импровизацию под актуальные треки. Занятия развивают
+              выносливость и раскрепощают — идеально для тех, кто хочет
+              двигаться смело и ярко.
+            </p>
+            <dl class="direction__meta">
+              <div class="direction__meta-item"><dt>Уровень</dt><dd>начинающие и продолжающие</dd></div>
+              <div class="direction__meta-item"><dt>Возраст</dt><dd>12+</dd></div>
+              <div class="direction__meta-item"><dt>Длительность</dt><dd>75 минут</dd></div>
+              <div class="direction__meta-item"><dt>Педагог</dt><dd>Дмитрий Волков</dd></div>
+              <div class="direction__meta-item"><dt>Расписание</dt><dd>пн, ср 19:30–20:45; сб 14:00–15:15</dd></div>
+              <div class="direction__meta-item"><dt>Стоимость</dt><dd>4 200 ₽ / 8 занятий</dd></div>
+            </dl>
+            <a class="btn btn--primary" href="register.html">Записаться</a>
+          </div>
+        </article>
+
+        <article class="direction direction--reverse" id="vogue" aria-labelledby="vogue-title">
+          <div class="direction__media">
+            <img class="direction__img" src="vog.jpg" alt="Занятие вогом" width="560" height="360">
+          </div>
+          <div class="direction__body">
+            <h2 class="direction__title" id="vogue-title">Вог</h2>
+            <p class="direction__text">
+              Танец, выросший из бальной культуры. Изучаем базовые элементы
+              (hands, catwalk, duckwalk, spins, dips), работу с линиями тела
+              и музыкальность. Vogue — это про уверенность, подачу и Character:
+              здесь важно не только движение, но и то, как вы его преподносите.
+              Подходит тем, кто хочет раскрыться на сцене и почувствовать
+              себя частью сообщества.
+            </p>
+            <dl class="direction__meta">
+              <div class="direction__meta-item"><dt>Уровень</dt><dd>любой</dd></div>
+              <div class="direction__meta-item"><dt>Возраст</dt><dd>16+</dd></div>
+              <div class="direction__meta-item"><dt>Длительность</dt><dd>60 минут</dd></div>
+              <div class="direction__meta-item"><dt>Педагог</dt><dd>Алина Рахимова</dd></div>
+              <div class="direction__meta-item"><dt>Расписание</dt><dd>вт, чт 18:00–19:00</dd></div>
+              <div class="direction__meta-item"><dt>Стоимость</dt><dd>3 900 ₽ / 8 занятий</dd></div>
+            </dl>
+            <a class="btn btn--primary" href="register.html">Записаться</a>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h3 class="footer__title">Ритмы Мечты</h3>
+          <p>Студия танцев для детей и взрослых.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="faq.html">Вопросы и ответы</a></li>
+            <li><a href="register.html">Регистрация</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li>г. Липецк, ул. Космонавтов, 7</li>
+            <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><a href="mailto:info@rhythms.ru">info@rhythms.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 «Ритмы Мечты». Все права защищены. Год разработки: 2026.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

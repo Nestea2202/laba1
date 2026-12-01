@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Ритмы Мечты</title>
+  <meta name="description" content="Вход в личный кабинет студии танцев «Ритмы Мечты».">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Ритмы Мечты — на главную">
+        <img class="logo__img" src="logo.jpg" alt="Логотип студии танцев «Ритмы Мечты»" width="48" height="48">
+        <span>Ритмы Мечты</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Открыть меню">
+        <span class="nav__burger-icon"></span>
+      </label>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="catalog.html">Направления</a></li>
+          <li><a class="nav__link" href="direction.html">О направлении</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="nav__link" href="faq.html">Вопросы и ответы</a></li>
+          <li><a class="nav__link nav__link--active" href="login.html" aria-current="page">Вход</a></li>
+          <li><a class="nav__link" href="register.html">Регистрация</a></li>
+          <li><a class="nav__link nav__link--profile" href="profile.html">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Вход в личный кабинет</h1>
+        <p class="section__lead">Рады видеть вас снова! Введите данные, чтобы продолжить.</p>
+
+        <form class="form" action="#" method="post" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="login-email">Электронная почта</label>
+            <input class="form__input" type="email" id="login-email" name="email"
+                   placeholder="you@example.com" required autocomplete="email">
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="login-password">Пароль</label>
+            <input class="form__input" type="password" id="login-password" name="password"
+                   placeholder="Ваш пароль" required minlength="8" autocomplete="current-password">
+          </div>
+
+          <div class="form__group form__checkbox">
+            <input type="checkbox" id="login-remember" name="remember">
+            <label for="login-remember">Запомнить меня</label>
+          </div>
+
+          <button class="btn btn--primary form__submit" type="submit">Войти</button>
+          <p class="form__footer">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h3 class="footer__title">Ритмы Мечты</h3>
+          <p>Студия танцев для детей и взрослых.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Направления</a></li>
+            <li><a href="faq.html">Вопросы и ответы</a></li>
+            <li><a href="register.html">Регистрация</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li>г. Липецк, ул. Космонавтов, 7</li>
+            <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><a href="mailto:info@rhythms.ru">info@rhythms.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 «Ритмы Мечты». Все права защищены. Год разработки: 2026.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

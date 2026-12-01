@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — Ритмы Мечты</title>
+  <meta name="description" content="Личный кабинет ученика студии танцев «Ритмы Мечты».">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Ритмы Мечты — на главную">
+        <img class="logo__img" src="logo.jpg" alt="Логотип студии танцев «Ритмы Мечты»" width="48" height="48">
+        <span>Ритмы Мечты</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Открыть меню">
+        <span class="nav__burger-icon"></span>
+      </label>
+
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="catalog.html">Направления</a></li>
+          <li><a class="nav__link" href="direction.html">О направлении</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          <li><a class="nav__link" href="faq.html">Вопросы и ответы</a></li>
+          <li><a class="nav__link" href="login.html">Вход</a></li>
+          <li><a class="nav__link" href="register.html">Регистрация</a></li>
+          <li><a class="nav__link nav__link--profile nav__link--active" href="profile.html" aria-current="page">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Личный кабинет</h1>
+        <p class="section__lead">Здравствуйте, Анастасия! Здесь ваши занятия и прогресс.</p>
+
+        <div class="dashboard">
+          <nav class="dashboard__nav" aria-label="Меню кабинета">
+            <ul>
+              <li><a href="profile.html">Мои занятия</a></li>
+              <li><a href="catalog.html">Записаться на занятие</a></li>
+              <li><a href="#">История посещений</a></li>
+              <li><a href="#">Настройки профиля</a></li>
+              <li><a href="index.html">Выйти</a></li>
+            </ul>
+          </nav>
+
+          <div class="dashboard__content">
+            <h2>Ближайшие занятия</h2>
+            <!-- Обертка для таблицы с прокруткой -->
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Дата</th>
+                    <th scope="col">Направление</th>
+                    <th scope="col">Педагог</th>
+                    <th scope="col">Время</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>12.09.2026</td><td>Современная хореография</td><td>Анна Соколова</td><td>19:00</td></tr>
+                  <tr><td>14.09.2026</td><td>Стретчинг</td><td>Мария Иванова</td><td>18:00</td></tr>
+                  <tr><td>17.09.2026</td><td>Современная хореография</td><td>Анна Соколова</td><td>12:00</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2>Мой прогресс</h2>
+            <div class="dashboard__stats">
+              <div class="stat">
+                <p class="stat__value">24</p>
+                <p class="stat__label">занятия посещено</p>
+              </div>
+              <div class="stat">
+                <p class="stat__value">3</p>
+                <p class="stat__label">направления</p>
+              </div>
+              <div class="stat">
+                <p class="stat__value">6</p>
+                <p class="stat__label">месяцев в студии</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h3 class="footer__title">Ритмы Мечты</h3>
+          <p>Студия танцев для детей и взрослых.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Разделы</h3>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Направления</a></li>
+            <li><a href="faq.html">Вопросы и ответы</a></li>
+            <li><a href="register.html">Регистрация</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li>г. Липецк, ул. Космонавтов, 7</li>
+            <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><a href="mailto:info@rhythms.ru">info@rhythms.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 «Ритмы Мечты». Все права защищены. Год разработки: 2026.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
